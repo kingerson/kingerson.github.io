@@ -25,6 +25,7 @@
         <li><a href="#about">About</a></li>
         <li><a href="#architecture">Architecture</a></li>
         <li><a href="#stack">Stack</a></li>
+        <li><a href="#ai">AI</a></li>
         <li><a href="#projects">Projects</a></li>
         <li><a href="#experience">Experience</a></li>
         <li><a href="#contact">Contact</a></li>
@@ -39,7 +40,7 @@
         <p class="hero__greeting">Hi, I'm</p>
         <h1 class="hero__name">Gerson Navarro</h1>
         <h2 class="hero__title">Senior Backend Engineer &amp; Software Architect</h2>
-        <p class="hero__tagline">Designing and building scalable distributed systems with Clean Architecture, DDD, and Event-Driven Design.</p>
+        <p class="hero__tagline">Designing and building scalable distributed systems with Clean Architecture, DDD, and Event-Driven Design &mdash; and bringing AI agents into the engineering workflow.</p>
         <div class="hero__links">
           <a href="https://github.com/kingerson" target="_blank" rel="noopener noreferrer" class="hero__link" aria-label="GitHub">
             <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
@@ -63,9 +64,10 @@
     <div class="container">
       <h2 class="section__title animate-in">About Me</h2>
       <div class="about__content animate-in">
-        <p>Senior Backend Engineer &amp; Software Architect with <strong>7+ years of experience</strong> designing, architecting, and building high-throughput distributed systems across <strong>Fintech</strong>, <strong>Retail</strong>, and <strong>Transactional Platforms</strong>.</p>
+        <p>Senior Backend Engineer &amp; Software Architect with <strong>9+ years of experience</strong> designing, architecting, and building high-throughput distributed systems across <strong>Fintech</strong>, <strong>Retail</strong>, and <strong>Transactional Platforms</strong>.</p>
         <p>I work across the full spectrum — from <strong>hands-on implementation</strong> with <strong>TypeScript (NestJS/Node.js)</strong>, <strong>C# (.NET 8)</strong>, and <strong>Python</strong>, to <strong>architectural decision-making</strong>: defining system boundaries, choosing persistence strategies, designing event topologies, and evaluating technology tradeoffs with ADRs.</p>
         <p>I've designed payment gateway architectures for <strong>PCI DSS Level I</strong> compliance, led event-driven platform modernizations with <strong>Kafka</strong>, and established architectural standards across multi-team organizations. I care about <strong>code quality</strong>, <strong>system design</strong>, and building engineering cultures that ship with confidence.</p>
+        <p>I also build the tooling that lets teams work with <strong>AI agents</strong> safely: custom <strong>MCP servers</strong>, agent plugins, <strong>Spec-Driven Development</strong> workflows, and telemetry that measures what the agents actually deliver and what they cost.</p>
       </div>
     </div>
   </section>
@@ -189,6 +191,46 @@
             <span class="tag tag--arch">Event Sourcing</span>
             <span class="tag tag--arch">Saga</span>
           </div>
+        </div>
+        <div class="stack__category animate-in">
+          <h3 class="stack__category-title">AI Engineering</h3>
+          <div class="stack__tags">
+            <span class="tag tag--arch">MCP Servers</span>
+            <span class="tag tag--arch">Agent Orchestration</span>
+            <span class="tag tag--arch">Spec-Driven Development</span>
+            <span class="tag tag--arch">Agent Plugins</span>
+            <span class="tag tag--arch">Usage &amp; Cost Telemetry</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- AI-Driven Engineering -->
+  <section id="ai" class="architecture section">
+    <div class="container">
+      <h2 class="section__title animate-in">AI-Driven Engineering</h2>
+      <p class="architecture__intro animate-in">I use AI across the whole development cycle and build the infrastructure around it. This is work shipped for engineering teams in production environments; the code is private, so here is what each piece does.</p>
+      <div class="architecture__grid">
+        <div class="architecture__card animate-in">
+          <div class="architecture__icon">&#9670;</div>
+          <h3>Custom MCP Servers</h3>
+          <p>Model Context Protocol servers that expose internal systems to AI agents as safe, well-scoped tools, so an agent can query, plan and act on real project context instead of guessing.</p>
+        </div>
+        <div class="architecture__card animate-in">
+          <div class="architecture__icon">&#9670;</div>
+          <h3>Agent Plugin for the Team</h3>
+          <p>A plugin of agents built for a team of 5 developers, packaging the team's conventions and workflows so every engineer gets the same assisted flow for planning, implementing and reviewing changes.</p>
+        </div>
+        <div class="architecture__card animate-in">
+          <div class="architecture__icon">&#9670;</div>
+          <h3>AI Telemetry Platform</h3>
+          <p>A telemetry platform that tracks agent operations, success rate, token usage and cost per model, turning AI adoption into numbers the team can review and improve.</p>
+        </div>
+        <div class="architecture__card animate-in">
+          <div class="architecture__icon">&#9670;</div>
+          <h3>Spec-Driven Development</h3>
+          <p>Specs first, then agents: I write the specification, let agents implement against it, and review the output like any other pull request. Planning and code review stay human.</p>
         </div>
       </div>
     </div>
@@ -355,32 +397,9 @@
           <div class="timeline__content">
             <div class="timeline__header">
               <h3 class="timeline__company">Maximo</h3>
-              <span class="timeline__date">2024 &mdash; Present</span>
             </div>
-            <p class="timeline__role">Senior Engineer</p>
-            <p class="timeline__achievement">Modernized backend from Node.js 14 to Node.js 20, established Hexagonal Architecture as the standard for all new services.</p>
-          </div>
-        </div>
-        <div class="timeline__item animate-in">
-          <div class="timeline__marker"></div>
-          <div class="timeline__content">
-            <div class="timeline__header">
-              <h3 class="timeline__company">BrickellPay</h3>
-              <span class="timeline__date">2025 &mdash; 2026</span>
-            </div>
-            <p class="timeline__role">Senior Engineer</p>
-            <p class="timeline__achievement">Designed payment gateway architecture from scratch with PCI DSS Level I compliance.</p>
-          </div>
-        </div>
-        <div class="timeline__item animate-in">
-          <div class="timeline__marker"></div>
-          <div class="timeline__content">
-            <div class="timeline__header">
-              <h3 class="timeline__company">Kreante</h3>
-              <span class="timeline__date">2023 &mdash; 2024</span>
-            </div>
-            <p class="timeline__role">Senior Engineer</p>
-            <p class="timeline__achievement">Designed multi-stack microservices ecosystem with Kafka event-driven architecture.</p>
+            <p class="timeline__role">Senior Software Engineer &middot; Fintech (credits, cards, mobile payments)</p>
+            <p class="timeline__achievement">Migrated backend services from Node.js 14 to Node.js 20 on AWS Lambda, refactored modules to Hexagonal Architecture and moved the data layer from MySQL to PostgreSQL with schema-based multi-tenancy. Built MCP servers, an agent plugin and an AI telemetry platform for the engineering team.</p>
           </div>
         </div>
         <div class="timeline__item animate-in">
@@ -388,10 +407,9 @@
           <div class="timeline__content">
             <div class="timeline__header">
               <h3 class="timeline__company">TektonLabs</h3>
-              <span class="timeline__date">2023 &mdash; 2024</span>
             </div>
-            <p class="timeline__role">Senior Engineer</p>
-            <p class="timeline__achievement">Integrated Elasticsearch for high-volume data search and optimization.</p>
+            <p class="timeline__role">Senior Software Engineer &middot; Software factory, client projects</p>
+            <p class="timeline__achievement"><strong>BrickellPay:</strong> designed a multi-processor payment gateway with 3DS, anti-fraud, webhooks and idempotency, and took part in PCI DSS Level I compliance. <strong>Laive:</strong> microservices with Node.js, NestJS and .NET 8, real-time events with Kafka and microfrontends. <strong>Maquisistemas:</strong> NestJS and .NET microservices, Elasticsearch for high-volume search.</p>
           </div>
         </div>
         <div class="timeline__item animate-in">
@@ -399,10 +417,9 @@
           <div class="timeline__content">
             <div class="timeline__header">
               <h3 class="timeline__company">IConstruye</h3>
-              <span class="timeline__date">2022 &mdash; 2023</span>
             </div>
-            <p class="timeline__role">Senior Engineer</p>
-            <p class="timeline__achievement">Designed multi-database persistence strategy combining MongoDB and PostgreSQL.</p>
+            <p class="timeline__role">Senior Software Engineer</p>
+            <p class="timeline__achievement">Built APIs with Node.js, NestJS, .NET 6 and MongoDB with AWS Cognito authentication, plus frontend archetypes in Angular and React.</p>
           </div>
         </div>
         <div class="timeline__item animate-in">
@@ -410,21 +427,29 @@
           <div class="timeline__content">
             <div class="timeline__header">
               <h3 class="timeline__company">Los Portales</h3>
-              <span class="timeline__date">2021 &mdash; 2022</span>
             </div>
-            <p class="timeline__role">Senior Engineer</p>
-            <p class="timeline__achievement">Implemented real-time event processing with Apache Kafka.</p>
+            <p class="timeline__role">Senior Software Engineer</p>
+            <p class="timeline__achievement">Implemented a serverless architecture on Azure (Functions, Node.js, Redis, SQL Server), microservice templates and Kafka messaging for the parking system migration.</p>
           </div>
         </div>
         <div class="timeline__item animate-in">
           <div class="timeline__marker"></div>
           <div class="timeline__content">
             <div class="timeline__header">
-              <h3 class="timeline__company">Real Plaza</h3>
-              <span class="timeline__date">2020 &mdash; 2021</span>
+              <h3 class="timeline__company">Zeit</h3>
             </div>
-            <p class="timeline__role">Senior Engineer</p>
-            <p class="timeline__achievement">Designed Java/Spring Boot microservices architecture deployed on AWS.</p>
+            <p class="timeline__role">Senior Software Engineer &middot; Consultancy, project for Real Plaza</p>
+            <p class="timeline__achievement">Built microservices on AWS (ECS, API Gateway, Aurora MySQL) and serverless solutions with Lambda, Node.js and Step Functions. Defined the architecture of new services in NestJS and .NET Core.</p>
+          </div>
+        </div>
+        <div class="timeline__item animate-in">
+          <div class="timeline__marker"></div>
+          <div class="timeline__content">
+            <div class="timeline__header">
+              <h3 class="timeline__company">Background</h3>
+            </div>
+            <p class="timeline__role">Software Engineer &middot; Consultancy</p>
+            <p class="timeline__achievement">Migrated websites to Azure, set up CI/CD in Azure DevOps and integrated services with SAP.</p>
           </div>
         </div>
       </div>
